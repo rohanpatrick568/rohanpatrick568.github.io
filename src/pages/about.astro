@@ -98,6 +98,73 @@ const updates = await getUpdates();
     </div>
   </section>
 
+  <section id="interests" class="section interests" aria-labelledby="interests-h">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Interests</p>
+        <h2 id="interests-h">What I nerd out about</h2>
+      </div>
+
+      <article id="paleontology" class="interest">
+        <div class="interest__lead">
+          <h3>Paleontology, minus the dinosaurs</h3>
+          <p>
+            Say "paleontology" and most people picture <i>T. rex</i>. I'm into what came tens of millions of years
+            later: the Cenozoic, the age of mammals, and especially the Ice Age giants. Think saber-toothed cats,
+            armadillo relatives that weighed as much as a car, and horses that started out in North America.
+          </p>
+        </div>
+        <ul class="interest__topics">
+          <li>
+            <h4>Saber-toothed cats</h4>
+            <p>Saber-tooths (the subfamily Machairodontinae) weren't the ancestors of lions or tigers. Their branch split off from every cat alive today around 22.5 million years ago. They weren't all alike, either: <i>Smilodon</i> was the heavyweight with the famous long fangs, while the scimitar-toothed <i>Homotherium</i> had shorter, serrated blades and a leaner build made for running.</p>
+          </li>
+          <li>
+            <h4>The frozen cub</h4>
+            <p>In 2020 a three-week-old <i>Homotherium latidens</i> cub came out of the Siberian permafrost with its dark brown fur still on, roughly 35,000 years after it died. Researchers CT-scanned it and set it beside a lion cub of the same age: rounder, wider paws and a neck more than twice as thick, already heavy with muscle. Add the <i>Homotherium</i> genome, which points to sharp daytime vision, stamina and social behavior, and you get a cat that may have run its prey down in daylight, in a group.</p>
+          </li>
+          <li>
+            <h4>Where big cats come from</h4>
+            <p>I like tracing lions and tigers back to the ancestor they share, which probably wore rosettes, the ringed spots you still see on leopards and jaguars. I also like mapping where their prehistoric ranges met, back when lions lived across the Sahara and deep into Eurasia.</p>
+          </li>
+          <li>
+            <h4>Horses, armor and evolution repeating itself</h4>
+            <p>Horses evolved in North America and then died out here about 12,000 years ago, after their relatives had crossed into the Old World, where zebras later evolved in Africa. Glyptodonts, the armored tanks of the Ice Age Americas, turned out to be giant armadillos, in the same family (the chlamyphorids) as today's pink fairy armadillo. And saber teeth evolved more than once, in animals that weren't cats at all. That's convergent evolution: nature arriving at the same answer twice.</p>
+          </li>
+        </ul>
+      </article>
+
+      <article id="motorsport" class="interest">
+        <div class="interest__lead">
+          <h3>Motorsport &amp; sim racing</h3>
+          <p>
+            The other rabbit hole is racing, and it has two halves. One is what I watch and read about: the rules,
+            history and engineering behind Formula 1 and sports cars. The other is what I actually drive, which is
+            online.
+          </p>
+        </div>
+        <ul class="interest__topics">
+          <li>
+            <h4>Formula 1, era by era</h4>
+            <p>I love tracking F1's regulations, because every rewrite produces a different kind of fast. I like stacking the eras against each other: the V10 cars of the early 2000s, the record-setting 2020 cars, and the ground-effect cars of 2022 to 2025, which pulled much of their grip from the shape of the floor. Peak downforce, straight-line speed and the engineering philosophy all shift from one to the next.</p>
+          </li>
+          <li>
+            <h4>GT3 and endurance racing</h4>
+            <p>I'm big on sports car history and homologation, the process of getting a car approved to race in its class. GT3 started in 2006 as the rung below GT1 and GT2, then grew past both of them, and past GTE, to become the worldwide standard for customer teams. I also like comparing how GT3 cars such as the Ferrari 296 GT3, the 992-generation Porsche 911 GT3 R and the Dodge Viper SRT GT3-R handle next to a lightweight prototype like an LMP3.</p>
+          </li>
+          <li>
+            <h4>Racing online</h4>
+            <p>Most of my racing is in Gran Turismo 7's Sport Mode, especially the Gr.3 Daily Races. Gr.3 is the game's GT3-style class, kept fair by Balance of Performance (BoP): power and weight adjustments that let very different cars race each other. So I weigh BoP matchups, check how stable a car is at top speed, and tune the DualSense controller's haptic and audio cues for tire slip. I also race in Forza Motorsport's Featured Multiplayer and drift against other players, in first person, in CarX Drift Racing. And I enjoy breaking down how each sim models traction and weight transfer.</p>
+          </li>
+          <li>
+            <h4>Karts and real cars</h4>
+            <p>Away from the screen, I'm interested in competitive karting, high-performance electric karts and real-world automotive engineering, particularly chassis balance, mechanical reliability and Japanese build quality.</p>
+          </li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
   <section class="section section--tint" aria-labelledby="timeline-h">
     <div class="wrap-text">
       <p class="eyebrow">Milestones</p>
@@ -148,6 +215,13 @@ const updates = await getUpdates();
   .life { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; }
   .life__item :global(.photo__frame) { border-radius: 1.25rem; margin-bottom: 1.25rem; }
   .life__item p { color: var(--ink-2); }
+  .interests { padding-top: 0; }
+  .interest { display: grid; grid-template-columns: 1fr 1.9fr; gap: 2rem 4rem; border-top: 2px solid var(--ink); padding-top: 1.75rem; }
+  .interest + .interest { margin-top: 4rem; }
+  .interest__lead p { color: var(--ink-2); font-size: 1.15rem; }
+  .interest__topics { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 2.5rem; }
+  .interest__topics h4 { font-size: 1.0625rem; font-weight: 700; }
+  .interest__topics p { color: var(--ink-2); margin: 0; }
   .timeline { list-style: none; margin: 1.5rem 0 0; padding: 0; border-left: 2px solid var(--ink); }
   .timeline li { position: relative; display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: 0 0 1.4rem 1.5rem; }
   .timeline li::before { content: ''; position: absolute; left: -0.45rem; top: 0.45rem; width: 0.8rem; height: 0.8rem; border-radius: 50%; background: var(--paper-2); border: 2px solid var(--ink); }
@@ -160,12 +234,14 @@ const updates = await getUpdates();
   .updates__date { font-weight: 600; color: var(--ink-3); margin-bottom: 0.3rem; font-size: 0.95rem; }
   .updates p:last-child { color: var(--ink-2); }
   @media (max-width: 64rem) {
-    .intro, .now__grid { grid-template-columns: 1fr; }
+    .intro, .now__grid, .interest { grid-template-columns: 1fr; }
     .intro__photo { max-width: 24rem; }
     .values, .life { grid-template-columns: 1fr; gap: 2rem; }
     .life__item :global(.photo) { max-width: 30rem; }
   }
   @media (max-width: 34rem) {
     .timeline li { grid-template-columns: 1fr; gap: 0.1rem; }
+    .interest__topics { grid-template-columns: 1fr; }
+    .interest + .interest { margin-top: 3rem; }
   }
 </style>
