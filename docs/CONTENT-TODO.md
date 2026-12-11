@@ -31,7 +31,7 @@ The framing guidance for each photo is in `src/data/photos.json` and on the plac
 
 These were left out because I had no source for them. Add any you'd like public:
 
-- **Hobbies and interests outside engineering.** The About page currently covers music (band), community (RA, NSBE) and your side projects. Tell me what you do for fun and it can get its own line.
+- **More hobbies and interests.** The About page covers music (band), community (RA, NSBE), your side projects, and now paleontology and motorsport under "What I nerd out about". Anything else you do for fun can get its own block there.
 - **Your instrument** in the Marching & Spirit Band.
 - **Senior design results.** Once the team compares the prototype against the reference meter, add the measured result to `mesonet-sound-meter.md`.
 - **Blog posts.** The blog has a finished empty state and a template. `docs/EDITING.md` lists post ideas drawn from your existing work.
@@ -48,6 +48,7 @@ These were left out because I had no source for them. Add any you'd like public:
 - **Acuta Digital:** the title "Technology Development Intern," Aug to Sep 2023, and the 300 videos and 600 data points.
 - **Hack-A-Damien 2025:** 3rd place, built with one teammate (not named).
 - **Minor:** Mathematics & Computer Science.
+- **"What I nerd out about" (About page):** written from the topics you listed. The science and racing facts were checked against published sources (for example, the *Homotherium* cub was described in 2024 and the genome study is from 2020, on a different specimen). Two wording choices to check: F1's ground-effect cars are dated "2022 to 2025" because the 2026 rules replaced them, and saber teeth evolving in non-cats is the example given for convergent evolution.
 - **Side projects** (Overload, Flipper Alerts) carry the note you approved: "This is one of the side projects I use to explore what I'm curious about. I built it with AI pair-programming tools; I decided what it should do, directed the work, and tested it."
 - **Both emails** (rpatrick@albany.edu and patrickrohan6@gmail.com) are shown on the Contact page, as you asked. Your university email may stop working after graduation, so you may want to drop it later in `src/config/site.ts`.
 

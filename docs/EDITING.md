@@ -128,4 +128,6 @@ Visitors' browsers save it as `Rohan-Patrick-Jr-Resume.pdf`. Change `resumeFileN
 
 ## The longer write-ups
 
-Page copy that isn't a project or post (the About story, values and the home page intro) lives directly in `src/pages/about.astro` and `src/pages/index.astro`. It's plain text between HTML tags, so you can edit the sentences without touching anything else.
+Page copy that isn't a project or post (the About story, values, interests and the home page intro) lives directly in `src/pages/about.astro` and `src/pages/index.astro`. It's plain text between HTML tags, so you can edit the sentences without touching anything else.
+
+The "What I nerd out about" section on the About page is made of blocks. To add another interest, copy one whole `<article class="interest">...</article>` block in `src/pages/about.astro` and change its headings and text. Scientific names go in `<i>...</i>` tags so they show in italics.
